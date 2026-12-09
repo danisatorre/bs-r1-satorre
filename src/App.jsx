@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
@@ -8,9 +9,17 @@ import Footer from './components/Footer'
 import { persona, habilidades, proyectos, redes } from './data/datos'
 
 function App() {
+  const [tema, setTema] = useState('light')
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-bs-theme', tema)
+  }, [tema])
+
+  const cambiarTema = () => setTema(tema === 'light' ? 'dark' : 'light')
+
   return (
     <>
-      <Navbar nombre={persona.nombre} />
+      <Navbar nombre={persona.nombre} tema={tema} onCambiarTema={cambiarTema} />
       <main>
         <Hero persona={persona} />
         <About persona={persona} />

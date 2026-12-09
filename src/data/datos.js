@@ -37,24 +37,24 @@ export const proyectos = [
   },
   {
     id: 3,
-    titulo: 'Tienda online',
-    descripcion: 'Catálogo de productos con carrito de compra y panel de administración en PHP.',
+    titulo: 'SegundaJugada',
+    descripcion: 'Tienda online de venta de segunda mano.',
     imagen: '/img/proyecto3.svg',
-    tecnologias: ['PHP', 'MySQL'],
-    enlace: 'https://github.com',
+    tecnologias: ['PHP', 'MySQL', 'JavaScript'],
+    enlace: 'https://github.com/danisatorre/SegundaJugada-POO',
   },
   {
     id: 4,
-    titulo: 'Blog personal',
-    descripcion: 'Blog con entradas en Markdown, etiquetas y diseño adaptado a móvil.',
+    titulo: 'Salonbook',
+    descripcion: 'Web de reservas para una peluquería.',
     imagen: '/img/proyecto4.svg',
-    tecnologias: ['Vue', 'Markdown'],
-    enlace: 'https://github.com',
+    tecnologias: ['Node.js', 'Express', 'JavaScript', 'MongoDB'],
+    enlace: 'https://github.com/danisatorre/salonbook',
   },
 ]
 
 export const redes = [
-  { nombre: 'GitHub', icono: 'bi-github', url: 'https://github.com' },
+  { nombre: 'GitHub', icono: 'bi-github', url: 'https://github.com/danisatorre' },
   { nombre: 'LinkedIn', icono: 'bi-linkedin', url: 'https://linkedin.com' },
   { nombre: 'Instagram', icono: 'bi-instagram', url: 'https://instagram.com' },
 ]
