@@ -1,6 +1,8 @@
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import { persona } from './data/datos'
+import About from './components/About'
+import Skills from './components/Skills'
+import { persona, habilidades } from './data/datos'
 
 function App() {
   return (
@@ -8,6 +10,8 @@ function App() {
       <Navbar nombre={persona.nombre} />
       <main>
         <Hero persona={persona} />
+        <About persona={persona} />
+        <Skills habilidades={habilidades} />
       </main>
     </>
   )
