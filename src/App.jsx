@@ -3,7 +3,9 @@ import Hero from './components/Hero'
 import About from './components/About'
 import Skills from './components/Skills'
 import ProjectCard from './components/ProjectCard'
-import { persona, habilidades, proyectos } from './data/datos'
+import Contact from './components/Contact'
+import Footer from './components/Footer'
+import { persona, habilidades, proyectos, redes } from './data/datos'
 
 function App() {
   return (
@@ -25,7 +27,9 @@ function App() {
             </div>
           </div>
         </section>
+        <Contact persona={persona} />
       </main>
+      <Footer nombre={persona.nombre} redes={redes} />
     </>
   )
 }
